@@ -1242,10 +1242,17 @@
       takeAll: CMStandard
       entries:
       - id: CMHandsInsulated
-      - id: CMJumpsuitQM
       - id: CMSatchelMarineTech
       - id: RMCQuartermasterJacket
       - id: RMCOuterClothingExternalWebbing
+    - name: Uniform
+      jobs:
+      - CMQuartermaster
+      choices: { CMUniform: 1 }
+      entries:
+      - id: CMJumpsuitQM
+        recommended: true
+      - id: CMJumpsuitBO
     - name: Gloves
       jobs:
       - CMQuartermaster
@@ -1368,6 +1375,7 @@
       - id: RMCScrubsCMO
         recommended: true
       - id: RMCJumpsuitDoctor
+      - id: CMJumpsuitBO
       - id: CMScrubsBlue
       - id: RMCScrubsLightBlue
       - id: CMScrubsGreen
